@@ -51,7 +51,7 @@ Progresso:
 - [ ] 3. Injetar a classe do use case e tratar o null pelo caso (erro do consumidor ou false no guard)
 - [ ] 4. Erro do consumidor ausente → creating-custom-errors
 - [ ] 5. inventorying-test-scenarios na classe consumidora; depois as skills de spec
-- [ ] 6. verifying-delivery e checklist de entrega
+- [ ] 6. entry-verifying-delivery e checklist de entrega
 ```
 
 ## Quando usar
@@ -183,5 +183,5 @@ Antes de responder, confirmar **todos**:
 - [ ] `null` vira erro do consumidor, ou `false` no guard
 - [ ] Sem import circular e sem `forwardRef`
 - [ ] Spec unitário com a classe do use case como token do mock
-- [ ] `inventorying-test-scenarios` rodou na classe consumidora; `verifying-delivery` rodou
+- [ ] `inventorying-test-scenarios` rodou na classe consumidora; `entry-verifying-delivery` rodou
 - [ ] Nenhum padrão copiado de outros arquivos — apenas esta skill

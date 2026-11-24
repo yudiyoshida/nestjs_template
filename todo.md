@@ -19,6 +19,3 @@ flow
   - action
   - check
   - decision
-
-create-new-feature
-evolving-existing-module

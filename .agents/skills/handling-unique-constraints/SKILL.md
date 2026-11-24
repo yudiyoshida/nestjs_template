@@ -48,7 +48,7 @@ Exceção: usuário apontar um arquivo — leia só esse arquivo.
 ```
 Progresso:
 - [ ] 1. Confirmar o campo único e o formato do módulo (anêmico, rico ou interno)
-- [ ] 2. Conferir o @unique da coluna (ausente → writing-prisma-model ou evolving-existing-module)
+- [ ] 2. Conferir o @unique da coluna (ausente → writing-prisma-model ou entry-evolving-existing-module)
 - [ ] 3. Localizar o erro 409 do campo (ausente → creating-custom-errors)
 - [ ] 4. existsBy<Campo> na porta e no adapter
 - [ ] 5. Checagem no create e, se o campo é editável, no edit
@@ -69,7 +69,7 @@ Progresso:
 
 | Situação | Onde vai |
 |----------|----------|
-| Coluna nova ou `@unique` no model | Skill `writing-prisma-model` ou `evolving-existing-module` |
+| Coluna nova ou `@unique` no model | Skill `writing-prisma-model` ou `entry-evolving-existing-module` |
 | Classe do erro de conflito que não existe | Skill `creating-custom-errors` |
 | Unicidade composta (`@@unique([a, b])`) | Fora (sem skill) |
 | Traduzir o `P2002` do Prisma no adapter | Fora (sem skill): decisão do template |

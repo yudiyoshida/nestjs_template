@@ -2,10 +2,10 @@
 
 Valem para código novo e para mudança em código que já existe. Toda geração de código segue receita fechada: sem Nest genérico, sem Prisma no use case, sem regra no controller, sem `@Roles()` inventado, sem um controller único, sem repository para leitura.
 
-- Código novo e mudança em módulo que já existe começam pela skill `create-new-feature`, que nomeia a skill de cada peça.
-- Toda entrega termina na skill `verifying-delivery`, com o relatório dos portões.
-- Ambiente local e banco de teste: skill `running-local-environment`. O `.env.test` nunca aponta para o banco de desenvolvimento: teste de integração apaga tabelas. Teste roda só por `npm test`, que define `NODE_ENV=test`; `npx jest` direto carrega o `.env.development`.
-- Skills moram em `.agents/skills/<kebab>/SKILL.md`. Skill nova ganha symlink em `.claude/skills/` e em `.cursor/skills/` apontando para `../../.agents/skills/<kebab>`. Skill nova ou editada: conferir o catálogo pela skill `validating-project-skills`.
+- Código novo e mudança em módulo que já existe começam pela skill `entry-create-new-feature`, que nomeia a skill de cada peça.
+- Toda entrega termina na skill `entry-verifying-delivery`, com o relatório dos portões.
+- Ambiente local e banco de teste: skill `entry-running-local-environment`. O `.env.test` nunca aponta para o banco de desenvolvimento: teste de integração apaga tabelas. Teste roda só por `npm test`, que define `NODE_ENV=test`; `npx jest` direto carrega o `.env.development`.
+- Skills moram em `.agents/skills/<kebab>/SKILL.md`. Skill nova ganha symlink em `.claude/skills/` e em `.cursor/skills/` apontando para `../../.agents/skills/<kebab>`. Skill nova ou editada: conferir o catálogo pela skill `entry-validating-project-skills`.
 - O formato de cada arquivo mora na skill da peça. Aqui ficam só as decisões que valem para todas.
 - Código existente que diverge destas leis é drift: não copiar o trecho.
 
@@ -68,7 +68,7 @@ Valem para código novo e para mudança em código que já existe. Toda geraçã
 
 ## Drift conhecido
 
-Arquivos que já existem e divergem da lei. Não copiar o trecho. Para achar desvio novo: skill `auditing-template-conformance`, que confere cada lei por script ou por leitura do agente, com evidência no relatório.
+Arquivos que já existem e divergem da lei. Não copiar o trecho. Para achar desvio novo: skill `entry-auditing-template-conformance`, que confere cada lei por script ou por leitura do agente, com evidência no relatório.
 
 | Arquivo | O que ignorar | No lugar |
 |---|---|---|

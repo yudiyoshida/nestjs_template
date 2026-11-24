@@ -61,7 +61,7 @@ Progresso:
 - [ ] 3. Injetar o gateway no use case que escreve e importar CacheModule.register() no módulo, se faltar
 - [ ] 4. Depois da gravação, apagar o que a tabela manda para aquela escrita
 - [ ] 5. inventorying-test-scenarios no use case; depois writing-unit-tests
-- [ ] 6. verifying-delivery e checklist de entrega
+- [ ] 6. entry-verifying-delivery e checklist de entrega
 ```
 
 ## Quando usar
@@ -172,5 +172,5 @@ Antes de responder, confirmar **todos**:
 - [ ] Create sem `delete`; lote com `setCommand('*')`
 - [ ] `CacheModule.register()` no módulo, se faltava; injeção por `TOKENS.CacheGateway`
 - [ ] `inventorying-test-scenarios` rodou no use case; spec com a ordem gravação → invalidação
-- [ ] `verifying-delivery` rodou
+- [ ] `entry-verifying-delivery` rodou
 - [ ] Nenhum padrão copiado de outros arquivos — apenas esta skill

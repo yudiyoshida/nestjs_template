@@ -55,7 +55,7 @@ Progresso:
 - [ ] 5. Método no adapter Nodemailer (render e toVendorMail ausentes → criar pelo template) e no fake
 - [ ] 6. Envio no use case pela regra de falha; SmtpModule.register() no módulo dele
 - [ ] 7. inventorying-test-scenarios no adapter real, no fake e no use case; depois as skills de spec
-- [ ] 8. verifying-delivery e checklist de entrega
+- [ ] 8. entry-verifying-delivery e checklist de entrega
 ```
 
 ## Quando usar
@@ -278,5 +278,5 @@ Antes de responder, confirmar **todos**:
 - [ ] `SmtpModule.register()` no módulo do use case; injeção por `TOKENS.SmtpGateway`
 - [ ] Envio depois da gravação; essencial propaga; informativo segue só com `ExternalApiError`
 - [ ] `inventorying-test-scenarios` rodou no adapter, no fake e no use case; specs pelas skills de spec
-- [ ] `verifying-delivery` rodou
+- [ ] `entry-verifying-delivery` rodou
 - [ ] Nenhum padrão copiado de outros arquivos — apenas esta skill
