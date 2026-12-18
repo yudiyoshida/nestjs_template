@@ -1,0 +1,26 @@
+# Development (hot reload)
+#   docker compose -f docker-compose.dev.yml up -d --build
+#
+# Rebuild (--build) after changing dependencies or config files:
+# only the folders mounted below are live.
+
+name: nestjs-template-dev
+
+services:
+  api:
+    build:
+      context: .
+      target: development
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # The container always listens on 3000; PORT only picks the host port
+      PORT: 3000
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      # node_modules and dist are not mounted: they always come from the image
+      - ./src:/app/src
+      - ./test:/app/test

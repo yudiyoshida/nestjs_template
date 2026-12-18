@@ -1,0 +1,27 @@
+# Installed and built inside the image
+node_modules
+dist
+build
+coverage
+*.tsbuildinfo
+
+# Never bake secrets or local state into an image
+.env*
+logs
+*.log
+.temp
+.tmp
+
+# Not needed by the build; keeping them out avoids useless cache invalidation
+.git
+.gitignore
+.dockerignore
+Dockerfile*
+docker-compose*.yml
+*.md
+.DS_Store
+.idea
+.vscode
+.cursor
+.claude
+.agents

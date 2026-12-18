@@ -1,0 +1,19 @@
+# Production
+#   docker compose up -d --build
+
+name: nestjs-template
+
+services:
+  api:
+    build:
+      context: .
+      target: production
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # The container always listens on 3000; PORT only picks the host port
+      PORT: 3000
+    ports:
+      - "${PORT:-3000}:3000"
