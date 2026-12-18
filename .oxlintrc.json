@@ -1,10 +1,74 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "rules": {
-    "typescript/no-explicit-any": "off",
-    "typescript/no-floating-promises": "error"
+  "plugins": ["typescript", "unicorn", "oxc", "vitest"],
+  "jsPlugins": ["@stylistic/eslint-plugin"],
+  "categories": {
+    "correctness": "error"
   },
   "env": {
-    "node": true
-  }
+    "node": true,
+    "vitest": true
+  },
+  "rules": {
+    "eslint/no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
+    "eslint/no-array-constructor": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-floating-promises": "error",
+    "typescript/ban-ts-comment": "error",
+    "typescript/no-empty-object-type": "error",
+    "typescript/no-namespace": "error",
+    "typescript/no-require-imports": "error",
+    "typescript/no-unnecessary-type-constraint": "error",
+    "typescript/no-unsafe-function-type": "error",
+
+    "@stylistic/arrow-parens": ["error", "always"],
+    "@stylistic/arrow-spacing": ["error", { "before": true, "after": true }],
+    "@stylistic/block-spacing": "error",
+    "@stylistic/brace-style": ["error", "stroustrup", { "allowSingleLine": true }],
+    "@stylistic/comma-dangle": ["error", "always-multiline"],
+    "@stylistic/comma-spacing": ["error", { "before": false, "after": true }],
+    "@stylistic/computed-property-spacing": ["error", "never"],
+    "@stylistic/dot-location": ["error", "property"],
+    "@stylistic/eol-last": ["error", "always"],
+    "@stylistic/function-call-spacing": ["error", "never"],
+    "@stylistic/indent": ["error", 2, { "MemberExpression": 1, "SwitchCase": 1, "ignoredNodes": ["PropertyDefinition"] }],
+    "@stylistic/indent-binary-ops": ["error", 2],
+    "@stylistic/key-spacing": "error",
+    "@stylistic/keyword-spacing": ["error", { "before": true, "after": true }],
+    "@stylistic/linebreak-style": ["error", "unix"],
+    "@stylistic/list-style": "error",
+    "@stylistic/max-statements-per-line": "error",
+    "@stylistic/member-delimiter-style": "error",
+    "@stylistic/new-parens": "error",
+    "@stylistic/no-extra-semi": "error",
+    "@stylistic/no-multi-spaces": "error",
+    "@stylistic/no-multiple-empty-lines": ["error", { "max": 1, "maxEOF": 0, "maxBOF": 0 }],
+    "@stylistic/no-tabs": "error",
+    "@stylistic/no-trailing-spaces": "error",
+    "@stylistic/no-whitespace-before-property": "error",
+    "@stylistic/operator-linebreak": ["error", "before"],
+    "@stylistic/padded-blocks": ["error", "never"],
+    "@stylistic/quote-props": ["error", "as-needed"],
+    "@stylistic/quotes": ["error", "single"],
+    "@stylistic/rest-spread-spacing": "error",
+    "@stylistic/semi": ["error", "always"],
+    "@stylistic/semi-spacing": "error",
+    "@stylistic/space-before-blocks": "error",
+    "@stylistic/space-before-function-paren": ["error", { "anonymous": "never", "named": "never", "asyncArrow": "never", "catch": "always" }],
+    "@stylistic/space-in-parens": ["error", "never"],
+    "@stylistic/space-infix-ops": "error",
+    "@stylistic/space-unary-ops": "error",
+    "@stylistic/switch-colon-spacing": "error",
+    "@stylistic/template-curly-spacing": "error",
+    "@stylistic/type-annotation-spacing": ["error", { "before": false, "after": true }],
+    "@stylistic/type-generic-spacing": "error"
+  },
+  "overrides": [
+    {
+      "files": ["**/*.module.ts"],
+      "rules": {
+        "@stylistic/list-style": ["error", { "overrides": { "ArrayExpression": { "singleLine": { "maxItems": 1 } } } }]
+      }
+    }
+  ]
 }
